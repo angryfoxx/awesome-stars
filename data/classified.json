@@ -1,0 +1,2511 @@
+{
+  "updated_at": "2026-06-02T15:08:01.809867Z",
+  "repositories": {
+    "pytest-dev/pluggy": {
+      "full_name": "pytest-dev/pluggy",
+      "category": "Python",
+      "short_reason": "A minimalist plugin system for Python.",
+      "tags": [
+        "python"
+      ]
+    },
+    "django-svcs/django-svcs": {
+      "full_name": "django-svcs/django-svcs",
+      "category": "Django",
+      "short_reason": "A Django integration for SVCS.",
+      "tags": [
+        "django"
+      ]
+    },
+    "simonw/djp": {
+      "full_name": "simonw/djp",
+      "category": "Django",
+      "short_reason": "A plugin system designed for Django.",
+      "tags": [
+        "django"
+      ]
+    },
+    "Colin-b/pytest_httpx": {
+      "full_name": "Colin-b/pytest_httpx",
+      "category": "Testing",
+      "short_reason": "pytest fixture to mock HTTPX requests.",
+      "tags": [
+        "python",
+        "testing"
+      ]
+    },
+    "run-llama/liteparse": {
+      "full_name": "run-llama/liteparse",
+      "category": "Miscellaneous",
+      "short_reason": "A document parser with various features.",
+      "tags": [
+        "document-processing"
+      ]
+    },
+    "pymupdf/PyMuPDF": {
+      "full_name": "pymupdf/PyMuPDF",
+      "category": "Python",
+      "short_reason": "High performance library for PDF manipulation.",
+      "tags": [
+        "python",
+        "pdf"
+      ]
+    },
+    "d3vyce/taskiq-deduplication": {
+      "full_name": "d3vyce/taskiq-deduplication",
+      "category": "Miscellaneous",
+      "short_reason": "Deduplication middleware for Taskiq.",
+      "tags": [
+        "python"
+      ]
+    },
+    "authzed/authzed-py": {
+      "full_name": "authzed/authzed-py",
+      "category": "Miscellaneous",
+      "short_reason": "Client library for interacting with SpiceDB.",
+      "tags": [
+        "python"
+      ]
+    },
+    "emmabostian/developer-portfolios": {
+      "full_name": "emmabostian/developer-portfolios",
+      "category": "Learning Resources",
+      "short_reason": "Inspiration for developer portfolios.",
+      "tags": [
+        "python"
+      ]
+    },
+    "codecrafters-io/build-your-own-x": {
+      "full_name": "codecrafters-io/build-your-own-x",
+      "category": "Learning Resources",
+      "short_reason": "Learn programming by recreating technologies.",
+      "tags": [
+        "learning",
+        "tutorials"
+      ]
+    },
+    "FareedKhan-dev/train-llm-from-scratch": {
+      "full_name": "FareedKhan-dev/train-llm-from-scratch",
+      "category": "LLM Tooling",
+      "short_reason": "Method for training LLMs from scratch.",
+      "tags": [
+        "llm",
+        "training"
+      ]
+    },
+    "BurntSushi/bttf": {
+      "full_name": "BurntSushi/bttf",
+      "category": "CLI Tools",
+      "short_reason": "Command line tool for datetime operations.",
+      "tags": [
+        "cli",
+        "command-line"
+      ]
+    },
+    "hynek/stamina": {
+      "full_name": "hynek/stamina",
+      "category": "Miscellaneous",
+      "short_reason": "Retries management for Python applications.",
+      "tags": [
+        "python"
+      ]
+    },
+    "dvf/opinionated-django": {
+      "full_name": "dvf/opinionated-django",
+      "category": "Django",
+      "short_reason": "Opinionated Django project with various patterns.",
+      "tags": [
+        "django"
+      ]
+    },
+    "hynek/svcs": {
+      "full_name": "hynek/svcs",
+      "category": "Django",
+      "short_reason": "Service Locator implementation for Python.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "lazybird/django-solo": {
+      "full_name": "lazybird/django-solo",
+      "category": "Django",
+      "short_reason": "Helps manage singletons in Django.",
+      "tags": [
+        "django"
+      ]
+    },
+    "otto-torino/django-baton": {
+      "full_name": "otto-torino/django-baton",
+      "category": "Django",
+      "short_reason": "Responsive Django admin application based on Bootstrap.",
+      "tags": [
+        "django"
+      ]
+    },
+    "etianen/django-reversion": {
+      "full_name": "etianen/django-reversion",
+      "category": "Django",
+      "short_reason": "Provides version control for Django model instances.",
+      "tags": [
+        "django"
+      ]
+    },
+    "adamchainz/django-integrity-policy": {
+      "full_name": "adamchainz/django-integrity-policy",
+      "category": "Django",
+      "short_reason": "Sets Integrity-Policy HTTP header in Django.",
+      "tags": [
+        "django"
+      ]
+    },
+    "tim-schilling/django-salmon": {
+      "full_name": "tim-schilling/django-salmon",
+      "category": "Observability",
+      "short_reason": "Standardized way to observe Django's internals.",
+      "tags": [
+        "django",
+        "observability"
+      ]
+    },
+    "withastro/astro": {
+      "full_name": "withastro/astro",
+      "category": "Frontend",
+      "short_reason": "The web framework for content-driven websites.",
+      "tags": [
+        "typescript"
+      ]
+    },
+    "goduni/unihttp": {
+      "full_name": "goduni/unihttp",
+      "category": "Python",
+      "short_reason": "Modern library for creating declarative API clients.",
+      "tags": [
+        "python"
+      ]
+    },
+    "adamchainz/treepoem": {
+      "full_name": "adamchainz/treepoem",
+      "category": "Miscellaneous",
+      "short_reason": "Barcode rendering for multiple types in Python.",
+      "tags": [
+        "python"
+      ]
+    },
+    "adamchainz/django-read-only": {
+      "full_name": "adamchainz/django-read-only",
+      "category": "Django",
+      "short_reason": "Disable Django database writes.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "adamchainz/sql-fingerprint": {
+      "full_name": "adamchainz/sql-fingerprint",
+      "category": "Miscellaneous",
+      "short_reason": "A SQL fingerprinter for database management.",
+      "tags": []
+    },
+    "openai/privacy-filter": {
+      "full_name": "openai/privacy-filter",
+      "category": "Miscellaneous",
+      "short_reason": "OpenAI Privacy Filter for data protection.",
+      "tags": [
+        "python"
+      ]
+    },
+    "wemake-services/caddy-gen": {
+      "full_name": "wemake-services/caddy-gen",
+      "category": "DevOps",
+      "short_reason": "Automated Caddy reverse proxy for Docker containers.",
+      "tags": []
+    },
+    "codespell-project/codespell": {
+      "full_name": "codespell-project/codespell",
+      "category": "Testing",
+      "short_reason": "Check code for common misspellings automatically.",
+      "tags": [
+        "python"
+      ]
+    },
+    "facebook/Lifeguard": {
+      "full_name": "facebook/Lifeguard",
+      "category": "Testing",
+      "short_reason": "Static analyzer for Lazy Imports in Python.",
+      "tags": [
+        "python"
+      ]
+    },
+    "Lum1104/Understand-Anything": {
+      "full_name": "Lum1104/Understand-Anything",
+      "category": "LLM Tooling",
+      "short_reason": "Creates interactive knowledge graphs for code.",
+      "tags": [
+        "typescript"
+      ]
+    },
+    "reagento/descanso": {
+      "full_name": "reagento/descanso",
+      "category": "Python",
+      "short_reason": "A modern way to create REST API clients.",
+      "tags": [
+        "python"
+      ]
+    },
+    "google/eng-practices": {
+      "full_name": "google/eng-practices",
+      "category": "Documentation",
+      "short_reason": "Google's Engineering Practices documentation.",
+      "tags": []
+    },
+    "alibaba/OpenSandbox": {
+      "full_name": "alibaba/OpenSandbox",
+      "category": "AI Agents",
+      "short_reason": "Secure runtime for AI agents with Kubernetes support.",
+      "tags": [
+        "python"
+      ]
+    },
+    "supertone-inc/supertonic": {
+      "full_name": "supertone-inc/supertonic",
+      "category": "AI Agents",
+      "short_reason": "On-device multilingual TTS using ONNX.",
+      "tags": []
+    },
+    "databasus/databasus": {
+      "full_name": "databasus/databasus",
+      "category": "Databases",
+      "short_reason": "PostgreSQL backup tool with recovery features.",
+      "tags": [
+        "postgresql",
+        "devops"
+      ]
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "category": "Miscellaneous",
+      "short_reason": "List of self-hosted free software applications.",
+      "tags": []
+    },
+    "RealOrangeOne/django-tasks-db": {
+      "full_name": "RealOrangeOne/django-tasks-db",
+      "category": "Django",
+      "short_reason": "ORM-based backend for Django Tasks.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "RealOrangeOne/django-tasks": {
+      "full_name": "RealOrangeOne/django-tasks",
+      "category": "Django",
+      "short_reason": "Backport of Django's built-in Tasks framework.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "django-parler/django-parler": {
+      "full_name": "django-parler/django-parler",
+      "category": "Django",
+      "short_reason": "Translate texts easily in Django applications.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "rtk-ai/rtk": {
+      "full_name": "rtk-ai/rtk",
+      "category": "CLI Tools",
+      "short_reason": "CLI proxy reducing LLM token consumption effectively.",
+      "tags": [
+        "rust",
+        "cli"
+      ]
+    },
+    "sequinstream/sequin": {
+      "full_name": "sequinstream/sequin",
+      "category": "Databases",
+      "short_reason": "Postgres change data capture for various data targets",
+      "tags": [
+        "postgres",
+        "cdc",
+        "streams"
+      ]
+    },
+    "tempest98/pgcache": {
+      "full_name": "tempest98/pgcache",
+      "category": "Databases",
+      "short_reason": "PostgreSQL proxy for query aware caching",
+      "tags": [
+        "postgres"
+      ]
+    },
+    "readysettech/readyset": {
+      "full_name": "readysettech/readyset",
+      "category": "Databases",
+      "short_reason": "Caching layer for MySQL and Postgres to scale reads",
+      "tags": [
+        "mysql",
+        "postgres"
+      ]
+    },
+    "agronholm/apscheduler": {
+      "full_name": "agronholm/apscheduler",
+      "category": "Python",
+      "short_reason": "Task scheduling library for Python",
+      "tags": [
+        "python",
+        "scheduling"
+      ]
+    },
+    "multica-ai/andrej-karpathy-skills": {
+      "full_name": "multica-ai/andrej-karpathy-skills",
+      "category": "Miscellaneous",
+      "short_reason": "File for enhancing LLM coding behavior",
+      "tags": []
+    },
+    "django-q2/django-q2": {
+      "full_name": "django-q2/django-q2",
+      "category": "Django",
+      "short_reason": "Distributed task queue for Django projects",
+      "tags": [
+        "django",
+        "task-queue"
+      ]
+    },
+    "deschler/django-modeltranslation": {
+      "full_name": "deschler/django-modeltranslation",
+      "category": "Django",
+      "short_reason": "Translates Django models using registration",
+      "tags": [
+        "django",
+        "translation"
+      ]
+    },
+    "efe/dj-translatemessages": {
+      "full_name": "efe/dj-translatemessages",
+      "category": "Django",
+      "short_reason": "LLM-powered translations for Django",
+      "tags": [
+        "django",
+        "translation"
+      ]
+    },
+    "pydantic/httpx2": {
+      "full_name": "pydantic/httpx2",
+      "category": "Python",
+      "short_reason": "Next generation HTTP client for Python",
+      "tags": [
+        "python"
+      ]
+    },
+    "quickwit-oss/quickwit": {
+      "full_name": "quickwit-oss/quickwit",
+      "category": "Observability",
+      "short_reason": "Cloud-native search engine for observability",
+      "tags": [
+        "cloud-native",
+        "search-engine"
+      ]
+    },
+    "WickyNilliams/cally": {
+      "full_name": "WickyNilliams/cally",
+      "category": "Frontend",
+      "short_reason": "Feature-rich calendar components",
+      "tags": [
+        "typescript",
+        "calendar"
+      ]
+    },
+    "Kludex/fastapi-tips": {
+      "full_name": "Kludex/fastapi-tips",
+      "category": "Learning Resources",
+      "short_reason": "Tips for FastAPI usage",
+      "tags": []
+    },
+    "axllent/mailpit": {
+      "full_name": "axllent/mailpit",
+      "category": "CI/CD",
+      "short_reason": "Email testing tool for developers",
+      "tags": [
+        "email-testing"
+      ]
+    },
+    "facebookincubator/cinderx": {
+      "full_name": "facebookincubator/cinderx",
+      "category": "Miscellaneous",
+      "short_reason": "High-performance extensions for Python runtime",
+      "tags": []
+    },
+    "EnterpriseDB/barman": {
+      "full_name": "EnterpriseDB/barman",
+      "category": "Databases",
+      "short_reason": "Backup and recovery manager for PostgreSQL",
+      "tags": [
+        "postgres"
+      ]
+    },
+    "vbyazilim/maoyyk2023-golang-101-kursu": {
+      "full_name": "vbyazilim/maoyyk2023-golang-101-kursu",
+      "category": "Learning Resources",
+      "short_reason": "Golang training materials from a course",
+      "tags": [
+        "golang"
+      ]
+    },
+    "polarsource/polar": {
+      "full_name": "polarsource/polar",
+      "category": "Miscellaneous",
+      "short_reason": "Business software with a focus on payments",
+      "tags": []
+    },
+    "dynaconf/dynaconf": {
+      "full_name": "dynaconf/dynaconf",
+      "category": "Python",
+      "short_reason": "Configuration management for Python applications",
+      "tags": [
+        "python",
+        "configuration"
+      ]
+    },
+    "fastapi-users/fastapi-users": {
+      "full_name": "fastapi-users/fastapi-users",
+      "category": "FastAPI",
+      "short_reason": "User management library for FastAPI",
+      "tags": [
+        "fastapi",
+        "users"
+      ]
+    },
+    "DoctorJohn/fastar": {
+      "full_name": "DoctorJohn/fastar",
+      "category": "Python",
+      "short_reason": "Rust tar crate bindings for Python",
+      "tags": [
+        "python"
+      ]
+    },
+    "binhnguyennus/awesome-scalability": {
+      "full_name": "binhnguyennus/awesome-scalability",
+      "category": "Miscellaneous",
+      "short_reason": "Explores patterns of scalable large-scale systems.",
+      "tags": []
+    },
+    "redis-developer/sql-redis": {
+      "full_name": "redis-developer/sql-redis",
+      "category": "Python",
+      "short_reason": "A utility for translating SQL commands to Redis.",
+      "tags": []
+    },
+    "microsoft/waza": {
+      "full_name": "microsoft/waza",
+      "category": "CLI Tools",
+      "short_reason": "CLI framework for creating and testing agent skills.",
+      "tags": []
+    },
+    "vigo/django-admin-list-filter": {
+      "full_name": "vigo/django-admin-list-filter",
+      "category": "Django",
+      "short_reason": "Autocompletion feature for Django admin list filters.",
+      "tags": []
+    },
+    "django-commons/django-typer": {
+      "full_name": "django-commons/django-typer",
+      "category": "Django",
+      "short_reason": "Uses Typer for defining management command interfaces in Django.",
+      "tags": []
+    },
+    "adamchainz/profiling-explorer": {
+      "full_name": "adamchainz/profiling-explorer",
+      "category": "Python",
+      "short_reason": "Tool for exploring Python profiling data in a table format.",
+      "tags": []
+    },
+    "wemake-services/django-test-migrations": {
+      "full_name": "wemake-services/django-test-migrations",
+      "category": "Django",
+      "short_reason": "Tests Django schema and data migrations effectively.",
+      "tags": []
+    },
+    "MarkusSintonen/pyreqwest": {
+      "full_name": "MarkusSintonen/pyreqwest",
+      "category": "Python",
+      "short_reason": "Fast HTTP client in Python based on Rust reqwest.",
+      "tags": []
+    },
+    "kiwicom/structlog-sentry": {
+      "full_name": "kiwicom/structlog-sentry",
+      "category": "Python",
+      "short_reason": "Integration of structlog with Sentry for monitoring.",
+      "tags": []
+    },
+    "codingjoe/django-health-check": {
+      "full_name": "codingjoe/django-health-check",
+      "category": "Django",
+      "short_reason": "Pluggable health checks for Django applications.",
+      "tags": []
+    },
+    "adr/madr": {
+      "full_name": "adr/madr",
+      "category": "Documentation",
+      "short_reason": "Markdown template for Architectural Decision Records.",
+      "tags": []
+    },
+    "Endava/cats": {
+      "full_name": "Endava/cats",
+      "category": "Testing",
+      "short_reason": "REST API fuzzer and negative testing tool for OpenAPI.",
+      "tags": []
+    },
+    "jekyll/jekyll": {
+      "full_name": "jekyll/jekyll",
+      "category": "Miscellaneous",
+      "short_reason": "Static site generator for blogs and websites.",
+      "tags": []
+    },
+    "crccheck/django-object-actions": {
+      "full_name": "crccheck/django-object-actions",
+      "category": "Django",
+      "short_reason": "App to add object tools in Django admin easily.",
+      "tags": []
+    },
+    "radiac/nanodjango": {
+      "full_name": "radiac/nanodjango",
+      "category": "Django",
+      "short_reason": "Single-file Django implementation with async support.",
+      "tags": []
+    },
+    "ui/django-post_office": {
+      "full_name": "ui/django-post_office",
+      "category": "Django",
+      "short_reason": "Django app for sending emails asynchronously.",
+      "tags": []
+    },
+    "owenlamont/ryl": {
+      "full_name": "owenlamont/ryl",
+      "category": "Miscellaneous",
+      "short_reason": "YAML linting re-implementation in Rust.",
+      "tags": []
+    },
+    "bigskysoftware/htmx": {
+      "full_name": "bigskysoftware/htmx",
+      "category": "Frontend",
+      "short_reason": "Tools for enhancing HTML with JavaScript interoperability.",
+      "tags": []
+    },
+    "amir20/dozzle": {
+      "full_name": "amir20/dozzle",
+      "category": "DevOps",
+      "short_reason": "Realtime log viewer for Docker, Swarm, and K8s.",
+      "tags": []
+    },
+    "adamchainz/django-htmx": {
+      "full_name": "adamchainz/django-htmx",
+      "category": "Django",
+      "short_reason": "Extensions for integrating Django with htmx.",
+      "tags": []
+    },
+    "facebook/pyrefly": {
+      "full_name": "facebook/pyrefly",
+      "category": "Miscellaneous",
+      "short_reason": "A fast type checker and language server for Python",
+      "tags": [
+        "python",
+        "type-checker"
+      ]
+    },
+    "wagtail/wagtail": {
+      "full_name": "wagtail/wagtail",
+      "category": "Django",
+      "short_reason": "A Django CMS focused on flexibility and user experience",
+      "tags": [
+        "django",
+        "cms"
+      ]
+    },
+    "Nuitka/Nuitka": {
+      "full_name": "Nuitka/Nuitka",
+      "category": "Python",
+      "short_reason": "Python compiler that converts Python code to executables",
+      "tags": [
+        "python",
+        "packaging-tool"
+      ]
+    },
+    "bahdotsh/wrkflw": {
+      "full_name": "bahdotsh/wrkflw",
+      "category": "GitHub Actions",
+      "short_reason": "Validate and run GitHub Actions locally",
+      "tags": [
+        "ci",
+        "devops",
+        "github-actions"
+      ]
+    },
+    "sbdchd/django-types": {
+      "full_name": "sbdchd/django-types",
+      "category": "Django",
+      "short_reason": "Type stubs for Django",
+      "tags": [
+        "django"
+      ]
+    },
+    "MagicStack/asyncpg": {
+      "full_name": "MagicStack/asyncpg",
+      "category": "Databases",
+      "short_reason": "Fast PostgreSQL client library for Python/asyncio",
+      "tags": [
+        "postgresql",
+        "database-driver"
+      ]
+    },
+    "warpdotdev/warp": {
+      "full_name": "warpdotdev/warp",
+      "category": "CLI Tools",
+      "short_reason": "Agentic development environment born out of the terminal",
+      "tags": [
+        "cli",
+        "terminal"
+      ]
+    },
+    "django-commons/django-prometheus": {
+      "full_name": "django-commons/django-prometheus",
+      "category": "Observability",
+      "short_reason": "Exports Django metrics for Prometheus monitoring",
+      "tags": [
+        "django",
+        "monitoring"
+      ]
+    },
+    "open-telemetry/opentelemetry-python": {
+      "full_name": "open-telemetry/opentelemetry-python",
+      "category": "Observability",
+      "short_reason": "OpenTelemetry Python API and SDK",
+      "tags": [
+        "opentelemetry",
+        "metrics"
+      ]
+    },
+    "ets-labs/python-dependency-injector": {
+      "full_name": "ets-labs/python-dependency-injector",
+      "category": "Python",
+      "short_reason": "Dependency injection framework for Python",
+      "tags": [
+        "python",
+        "dependency-injection"
+      ]
+    },
+    "h4ckf0r0day/obscura": {
+      "full_name": "h4ckf0r0day/obscura",
+      "category": "Miscellaneous",
+      "short_reason": "Headless browser for AI agents and web scraping",
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    "aio-libs/aiohttp": {
+      "full_name": "aio-libs/aiohttp",
+      "category": "Python",
+      "short_reason": "Asynchronous HTTP client/server framework for Python",
+      "tags": [
+        "aiohttp"
+      ]
+    },
+    "Textualize/textual": {
+      "full_name": "Textualize/textual",
+      "category": "CLI Tools",
+      "short_reason": "Lean application framework for building UIs with Python",
+      "tags": [
+        "cli",
+        "python"
+      ]
+    },
+    "pydantic/pydantic-ai": {
+      "full_name": "pydantic/pydantic-ai",
+      "category": "AI Agents",
+      "short_reason": "AI Agent Framework using Pydantic",
+      "tags": [
+        "ai-agents",
+        "pydantic"
+      ]
+    },
+    "thejchap/jdb": {
+      "full_name": "thejchap/jdb",
+      "category": "Miscellaneous",
+      "short_reason": "Distributed key-value store written in Python",
+      "tags": [
+        "python"
+      ]
+    },
+    "mr-fatalyst/oxyde": {
+      "full_name": "mr-fatalyst/oxyde",
+      "category": "Databases",
+      "short_reason": "Type-safe asynchronous ORM with Pydantic core",
+      "tags": [
+        "database",
+        "postgresql",
+        "orm"
+      ]
+    },
+    "thejchap/tryke": {
+      "full_name": "thejchap/tryke",
+      "category": "Testing",
+      "short_reason": "Rust-based Python test runner with Jest-style API",
+      "tags": [
+        "testing"
+      ]
+    },
+    "emmett-framework/granian": {
+      "full_name": "emmett-framework/granian",
+      "category": "Python",
+      "short_reason": "Rust HTTP server for Python applications",
+      "tags": [
+        "python",
+        "http-server"
+      ]
+    },
+    "boxed/django-fastdev": {
+      "full_name": "boxed/django-fastdev",
+      "category": "Django",
+      "short_reason": "App to enhance Django development experience",
+      "tags": [
+        "django"
+      ]
+    },
+    "hjwp/pytest-icdiff": {
+      "full_name": "hjwp/pytest-icdiff",
+      "category": "Testing",
+      "short_reason": "Better error messages for assert equals in pytest",
+      "tags": [
+        "python",
+        "testing"
+      ]
+    },
+    "stribny/sidewinder": {
+      "full_name": "stribny/sidewinder",
+      "category": "Django",
+      "short_reason": "Django starter kit with good defaults for developers.",
+      "tags": []
+    },
+    "ghazi-git/drf-standardized-errors": {
+      "full_name": "ghazi-git/drf-standardized-errors",
+      "category": "Django",
+      "short_reason": "Standardizes DRF API error responses.",
+      "tags": []
+    },
+    "tombi-toml/tombi": {
+      "full_name": "tombi-toml/tombi",
+      "category": "CLI Tools",
+      "short_reason": "Formatter and linter for TOML files.",
+      "tags": []
+    },
+    "adamchainz/time-machine": {
+      "full_name": "adamchainz/time-machine",
+      "category": "Testing",
+      "short_reason": "Time travel functionality for Python tests.",
+      "tags": []
+    },
+    "bloomberg/memray": {
+      "full_name": "bloomberg/memray",
+      "category": "Testing",
+      "short_reason": "Memory profiler tool for Python to detect leaks.",
+      "tags": []
+    },
+    "UnknownPlatypus/djangofmt": {
+      "full_name": "UnknownPlatypus/djangofmt",
+      "category": "Django",
+      "short_reason": "HTML-aware Django template formatter.",
+      "tags": []
+    },
+    "browniebroke/django-remake-migrations": {
+      "full_name": "browniebroke/django-remake-migrations",
+      "category": "Django",
+      "short_reason": "Recreates all migrations for Django projects.",
+      "tags": []
+    },
+    "browniebroke/django-codemod": {
+      "full_name": "browniebroke/django-codemod",
+      "category": "Django",
+      "short_reason": "Automatically fixes Django deprecations.",
+      "tags": []
+    },
+    "karpetrosyan/hishel": {
+      "full_name": "karpetrosyan/hishel",
+      "category": "Miscellaneous",
+      "short_reason": "Elegant HTTP caching tool for Python.",
+      "tags": []
+    },
+    "dmtrKovalenko/fff": {
+      "full_name": "dmtrKovalenko/fff",
+      "category": "CLI Tools",
+      "short_reason": "Fast and accurate file search toolkit.",
+      "tags": []
+    },
+    "basecamp/kamal": {
+      "full_name": "basecamp/kamal",
+      "category": "Miscellaneous",
+      "short_reason": "Web app deployment tool.",
+      "tags": []
+    },
+    "RegioHelden/django-temporalio": {
+      "full_name": "RegioHelden/django-temporalio",
+      "category": "Django",
+      "short_reason": "Integration of Temporal.io with Django.",
+      "tags": []
+    },
+    "temporalio/samples-python": {
+      "full_name": "temporalio/samples-python",
+      "category": "Learning Resources",
+      "short_reason": "Samples for using Temporal Python SDK.",
+      "tags": []
+    },
+    "temporal-community/temporal-ai-agent": {
+      "full_name": "temporal-community/temporal-ai-agent",
+      "category": "AI Agents",
+      "short_reason": "AI agent demo in a Temporal workflow.",
+      "tags": []
+    },
+    "datalab-to/marker": {
+      "full_name": "datalab-to/marker",
+      "category": "Miscellaneous",
+      "short_reason": "Convert PDF to markdown and JSON quickly.",
+      "tags": []
+    },
+    "vintasoftware/django-temporal-demo": {
+      "full_name": "vintasoftware/django-temporal-demo",
+      "category": "Django",
+      "short_reason": "Demo project for Temporal in Django.",
+      "tags": []
+    },
+    "fathyb/carbonyl": {
+      "full_name": "fathyb/carbonyl",
+      "category": "Miscellaneous",
+      "short_reason": "Run Chromium inside your terminal.",
+      "tags": []
+    },
+    "j178/prek": {
+      "full_name": "j178/prek",
+      "category": "CLI Tools",
+      "short_reason": "Fast Git hook manager as pre-commit alternative.",
+      "tags": []
+    },
+    "henschkowski/django-python3-ldap_with_authorization": {
+      "full_name": "henschkowski/django-python3-ldap_with_authorization",
+      "category": "Django",
+      "short_reason": "Django LDAP authentication backend with authorization.",
+      "tags": []
+    },
+    "dswistowski/django-tasks-temporal": {
+      "full_name": "dswistowski/django-tasks-temporal",
+      "category": "Django",
+      "short_reason": "Temporal workflow task queue backend for Django.",
+      "tags": []
+    },
+    "aquasecurity/trivy": {
+      "full_name": "aquasecurity/trivy",
+      "category": "Security",
+      "short_reason": "Finds vulnerabilities and misconfigurations in several environments.",
+      "tags": [
+        "security",
+        "devops"
+      ]
+    },
+    "docling-project/docling": {
+      "full_name": "docling-project/docling",
+      "category": "LLM Tooling",
+      "short_reason": "Prepares documents for generative AI use.",
+      "tags": [
+        "ai",
+        "document-parsing"
+      ]
+    },
+    "google/magika": {
+      "full_name": "google/magika",
+      "category": "AI Agents",
+      "short_reason": "AI-powered file content type detection.",
+      "tags": [
+        "ai",
+        "filetype"
+      ]
+    },
+    "mxab/pre-commit-trivy": {
+      "full_name": "mxab/pre-commit-trivy",
+      "category": "Miscellaneous",
+      "short_reason": "No description provided, classification unclear.",
+      "tags": [
+        "misc"
+      ]
+    },
+    "ag2ai/faststream": {
+      "full_name": "ag2ai/faststream",
+      "category": "Python",
+      "short_reason": "Asynchronous framework for building services interacting with event streams.",
+      "tags": [
+        "python",
+        "asyncio"
+      ]
+    },
+    "taskiq-python/taskiq": {
+      "full_name": "taskiq-python/taskiq",
+      "category": "Python",
+      "short_reason": "Distributed task queue supporting async jobs.",
+      "tags": [
+        "python",
+        "asyncio"
+      ]
+    },
+    "Bogdanp/dramatiq": {
+      "full_name": "Bogdanp/dramatiq",
+      "category": "Python",
+      "short_reason": "Reliable background task processing library for Python.",
+      "tags": [
+        "python",
+        "task-manager"
+      ]
+    },
+    "PSU3D0/formualizer": {
+      "full_name": "PSU3D0/formualizer",
+      "category": "Miscellaneous",
+      "short_reason": "Specific purpose not clear; embeddable spreadsheet engine.",
+      "tags": [
+        "rust",
+        "spreadsheet"
+      ]
+    },
+    "python-attrs/attrs": {
+      "full_name": "python-attrs/attrs",
+      "category": "Python",
+      "short_reason": "Class creation in Python without boilerplate code.",
+      "tags": [
+        "python",
+        "oop"
+      ]
+    },
+    "octoenergy/public-conventions": {
+      "full_name": "octoenergy/public-conventions",
+      "category": "Miscellaneous",
+      "short_reason": "No description provided, classification unclear.",
+      "tags": [
+        "misc"
+      ]
+    },
+    "terricain/aioboto3": {
+      "full_name": "terricain/aioboto3",
+      "category": "Python",
+      "short_reason": "Async wrapper for using boto3 resources.",
+      "tags": [
+        "python",
+        "aws"
+      ]
+    },
+    "wemake-services/asyncio-redis-rate-limit": {
+      "full_name": "wemake-services/asyncio-redis-rate-limit",
+      "category": "Python",
+      "short_reason": "Rate limiter for async functions utilizing Redis.",
+      "tags": [
+        "python",
+        "redis",
+        "rate-limiter"
+      ]
+    },
+    "utkusen/sast-skills": {
+      "full_name": "utkusen/sast-skills",
+      "category": "AI Agents",
+      "short_reason": "Agent skills converting AI coder into a SAST scanner.",
+      "tags": [
+        "ai-security",
+        "sast"
+      ]
+    },
+    "wemake-services/wemake-django-template": {
+      "full_name": "wemake-services/wemake-django-template",
+      "category": "Django",
+      "short_reason": "Django template focused on code quality and security.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "litestar-org/polyfactory": {
+      "full_name": "litestar-org/polyfactory",
+      "category": "Python",
+      "short_reason": "Factory library for mock data generation.",
+      "tags": [
+        "python",
+        "data-generation"
+      ]
+    },
+    "tim-schilling/django-security-label": {
+      "full_name": "tim-schilling/django-security-label",
+      "category": "Miscellaneous",
+      "short_reason": "No description provided, classification unclear.",
+      "tags": [
+        "misc"
+      ]
+    },
+    "pypa/pip-audit": {
+      "full_name": "pypa/pip-audit",
+      "category": "Security",
+      "short_reason": "Audits Python environments for known security vulnerabilities.",
+      "tags": [
+        "python",
+        "security"
+      ]
+    },
+    "python-arq/arq": {
+      "full_name": "python-arq/arq",
+      "category": "Python",
+      "short_reason": "Job queuing and RPC in Python with asyncio and Redis.",
+      "tags": [
+        "python",
+        "async",
+        "redis"
+      ]
+    },
+    "microsoft/RustTraining": {
+      "full_name": "microsoft/RustTraining",
+      "category": "Learning Resources",
+      "short_reason": "Training materials for learning Rust.",
+      "tags": [
+        "rust",
+        "education"
+      ]
+    },
+    "simonw/research": {
+      "full_name": "simonw/research",
+      "category": "Miscellaneous",
+      "short_reason": "General research projects, specific classification unclear.",
+      "tags": [
+        "misc"
+      ]
+    },
+    "alicankiraz1/Codex-Sentinel": {
+      "full_name": "alicankiraz1/Codex-Sentinel",
+      "category": "Security",
+      "short_reason": "Security skills for Codex to help teams ship safer code.",
+      "tags": [
+        "security",
+        "ai-agents"
+      ]
+    },
+    "erayerturk/shadowplug": {
+      "full_name": "erayerturk/shadowplug",
+      "category": "Security",
+      "short_reason": "Privacy dongle that enhances USB security with VPN.",
+      "tags": [
+        "security",
+        "devops"
+      ]
+    },
+    "Elagoht/StatiGo": {
+      "full_name": "Elagoht/StatiGo",
+      "category": "Miscellaneous",
+      "short_reason": "Website builder framework with SSR, SSG, and ISR.",
+      "tags": [
+        "website-builder"
+      ]
+    },
+    "eser/stack": {
+      "full_name": "eser/stack",
+      "category": "Miscellaneous",
+      "short_reason": "Portability solution powered by Deno and JavaScript.",
+      "tags": [
+        "deno",
+        "portability"
+      ]
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "category": "AI Agents",
+      "short_reason": "Best practices for coding with Claude AI.",
+      "tags": [
+        "ai-agents",
+        "learning-resources"
+      ]
+    },
+    "tobymao/saq": {
+      "full_name": "tobymao/saq",
+      "category": "Python",
+      "short_reason": "Simple async message queue library in Python.",
+      "tags": [
+        "python",
+        "async"
+      ]
+    },
+    "robinebers/openusage": {
+      "full_name": "robinebers/openusage",
+      "category": "Miscellaneous",
+      "short_reason": "Open-source tool to manage subscriptions efficiently.",
+      "tags": [
+        "subscription"
+      ]
+    },
+    "adamchainz/django-upgrade": {
+      "full_name": "adamchainz/django-upgrade",
+      "category": "Django",
+      "short_reason": "Automatically upgrade Django projects with ease.",
+      "tags": [
+        "django",
+        "package-management"
+      ]
+    },
+    "AlexsJones/llmfit": {
+      "full_name": "AlexsJones/llmfit",
+      "category": "LLM Tooling",
+      "short_reason": "Find compatible models for your hardware effortlessly.",
+      "tags": [
+        "llm",
+        "ai-agents"
+      ]
+    },
+    "mitsuhiko/agent-stuff": {
+      "full_name": "mitsuhiko/agent-stuff",
+      "category": "AI Agents",
+      "short_reason": "Commands used with Claude agents.",
+      "tags": [
+        "ai-agents",
+        "cli-tools"
+      ]
+    },
+    "ComposioHQ/awesome-claude-skills": {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "category": "Learning Resources",
+      "short_reason": "Curated skills and tools for Claude AI workflows.",
+      "tags": [
+        "ai-agents",
+        "learning-resources"
+      ]
+    },
+    "f/textream": {
+      "full_name": "f/textream",
+      "category": "Miscellaneous",
+      "short_reason": "MacOS teleprompter app with real-time script highlighting.",
+      "tags": [
+        "macos-app"
+      ]
+    },
+    "firecrawl/firecrawl": {
+      "full_name": "firecrawl/firecrawl",
+      "category": "AI Agents",
+      "short_reason": "API to interact with the web at scale using AI.",
+      "tags": [
+        "ai",
+        "ai-agents",
+        "web-scraping"
+      ]
+    },
+    "wowu/docker-rollout": {
+      "full_name": "wowu/docker-rollout",
+      "category": "DevOps",
+      "short_reason": "Zero downtime deployment solution for Docker Compose.",
+      "tags": [
+        "docker",
+        "devops"
+      ]
+    },
+    "alvarobartt/hf-mem": {
+      "full_name": "alvarobartt/hf-mem",
+      "category": "CLI Tools",
+      "short_reason": "CLI for estimating Hugging Face model memory requirements.",
+      "tags": [
+        "cli-tools",
+        "huggingface"
+      ]
+    },
+    "getsentry/responses": {
+      "full_name": "getsentry/responses",
+      "category": "Testing",
+      "short_reason": "Utility for mocking Python Requests for testing.",
+      "tags": [
+        "testing",
+        "python"
+      ]
+    },
+    "PostHog/posthog": {
+      "full_name": "PostHog/posthog",
+      "category": "Observability",
+      "short_reason": "All-in-one platform for product analytics and user data.",
+      "tags": [
+        "observability",
+        "analytics"
+      ]
+    },
+    "x1xhlol/system-prompts-and-models-of-ai-tools": {
+      "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "category": "AI Agents",
+      "short_reason": "Collection of system prompts and tools for AI models.",
+      "tags": [
+        "ai-agents",
+        "open-source"
+      ]
+    },
+    "Kludex/starlette": {
+      "full_name": "Kludex/starlette",
+      "category": "Python",
+      "short_reason": "ASGI framework for building web applications in Python.",
+      "tags": [
+        "python",
+        "asgi"
+      ]
+    },
+    "rustfs/rustfs": {
+      "full_name": "rustfs/rustfs",
+      "category": "Miscellaneous",
+      "short_reason": "High-performance object storage system compatible with S3.",
+      "tags": [
+        "object-storage",
+        "cloud-native"
+      ]
+    },
+    "schemathesis/schemathesis": {
+      "full_name": "schemathesis/schemathesis",
+      "category": "Testing",
+      "short_reason": "Catch API bugs before your users do",
+      "tags": [
+        "api",
+        "testing",
+        "python",
+        "cli"
+      ]
+    },
+    "mitsuhiko/minijinja": {
+      "full_name": "mitsuhiko/minijinja",
+      "category": "Miscellaneous",
+      "short_reason": "Template engine compatible with Jinja/Jinja2",
+      "tags": [
+        "rust",
+        "jinja",
+        "templates"
+      ]
+    },
+    "poexam/poexam": {
+      "full_name": "poexam/poexam",
+      "category": "Miscellaneous",
+      "short_reason": "Fast PO linter",
+      "tags": [
+        "rust",
+        "linter",
+        "gettext"
+      ]
+    },
+    "django-hijack/django-hijack": {
+      "full_name": "django-hijack/django-hijack",
+      "category": "Django",
+      "short_reason": "Admins can log in on behalf of other users",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "wemake-services/django-modern-rest": {
+      "full_name": "wemake-services/django-modern-rest",
+      "category": "Django",
+      "short_reason": "Modern REST framework for Django with async support",
+      "tags": [
+        "django",
+        "rest",
+        "api",
+        "python"
+      ]
+    },
+    "deepseek-ai/DeepSeek-OCR-2": {
+      "full_name": "deepseek-ai/DeepSeek-OCR-2",
+      "category": "Miscellaneous",
+      "short_reason": "Visual Causal Flow",
+      "tags": []
+    },
+    "py-pa/django-minio-storage": {
+      "full_name": "py-pa/django-minio-storage",
+      "category": "Django",
+      "short_reason": "Django storage driver for MinIO",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "theriverman/django-minio-backend": {
+      "full_name": "theriverman/django-minio-backend",
+      "category": "Django",
+      "short_reason": "MinIO Backend for Django",
+      "tags": [
+        "django",
+        "minio",
+        "python"
+      ]
+    },
+    "nibzard/awesome-agentic-patterns": {
+      "full_name": "nibzard/awesome-agentic-patterns",
+      "category": "AI Agents",
+      "short_reason": "Curated catalogue of agentic AI patterns",
+      "tags": [
+        "ai",
+        "learning"
+      ]
+    },
+    "inancgumus/gobyexample": {
+      "full_name": "inancgumus/gobyexample",
+      "category": "Learning Resources",
+      "short_reason": "Programmer's guide to idiomatic Go",
+      "tags": [
+        "go",
+        "learning",
+        "tutorial"
+      ]
+    },
+    "inancgumus/learngo": {
+      "full_name": "inancgumus/learngo",
+      "category": "Learning Resources",
+      "short_reason": "1000+ hand-crafted Go examples and exercises",
+      "tags": [
+        "go",
+        "learning",
+        "tutorial"
+      ]
+    },
+    "model-bakers/model_bakery": {
+      "full_name": "model-bakers/model_bakery",
+      "category": "Django",
+      "short_reason": "Object factory for Django",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "kip-dili/kip": {
+      "full_name": "kip-dili/kip",
+      "category": "Miscellaneous",
+      "short_reason": "Programming language with grammatical cases in Turkish",
+      "tags": [
+        "haskell",
+        "programming-language"
+      ]
+    },
+    "mondeja/pre-commit-po-hooks": {
+      "full_name": "mondeja/pre-commit-po-hooks",
+      "category": "Miscellaneous",
+      "short_reason": "Hooks for pre-commit useful with PO files",
+      "tags": [
+        "python",
+        "pre-commit"
+      ]
+    },
+    "huseyinbabal/tredis": {
+      "full_name": "huseyinbabal/tredis",
+      "category": "Miscellaneous",
+      "short_reason": "Terminal UI for Redis data management",
+      "tags": [
+        "redis",
+        "rust"
+      ]
+    },
+    "Universal-Commerce-Protocol/samples": {
+      "full_name": "Universal-Commerce-Protocol/samples",
+      "category": "Miscellaneous",
+      "short_reason": "Samples for UCP",
+      "tags": [
+        "python"
+      ]
+    },
+    "Universal-Commerce-Protocol/python-sdk": {
+      "full_name": "Universal-Commerce-Protocol/python-sdk",
+      "category": "Miscellaneous",
+      "short_reason": "Official Python SDK for UCP",
+      "tags": [
+        "python"
+      ]
+    },
+    "f/prompts.chat": {
+      "full_name": "f/prompts.chat",
+      "category": "LLM Tooling",
+      "short_reason": "Share and discover prompts for ChatGPT",
+      "tags": [
+        "ai",
+        "chatgpt",
+        "prompt-engineering",
+        "typescript"
+      ]
+    },
+    "Universal-Commerce-Protocol/ucp": {
+      "full_name": "Universal-Commerce-Protocol/ucp",
+      "category": "Documentation",
+      "short_reason": "Specification and documentation for UCP",
+      "tags": [
+        "python"
+      ]
+    },
+    "getsentry/sentry": {
+      "full_name": "getsentry/sentry",
+      "category": "Observability",
+      "short_reason": "Error tracking and performance monitoring",
+      "tags": [
+        "python",
+        "devops",
+        "monitoring"
+      ]
+    },
+    "gommzystudio/device-activity-tracker": {
+      "full_name": "gommzystudio/device-activity-tracker",
+      "category": "Security",
+      "short_reason": "Demonstrates sensitive device activity tracking through leaked data patterns.",
+      "tags": [
+        "typescript",
+        "privacy",
+        "exploit"
+      ]
+    },
+    "huseyinbabal/taws": {
+      "full_name": "huseyinbabal/taws",
+      "category": "CLI Tools",
+      "short_reason": "Terminal UI for viewing and managing AWS resources.",
+      "tags": [
+        "aws",
+        "terminal"
+      ]
+    },
+    "Shubhamsaboo/awesome-llm-apps": {
+      "full_name": "Shubhamsaboo/awesome-llm-apps",
+      "category": "LLM Tooling",
+      "short_reason": "Collection of AI Agent & RAG apps for customization and deployment.",
+      "tags": [
+        "python",
+        "llms",
+        "agents"
+      ]
+    },
+    "dotenv-linter/dotenv-linter": {
+      "full_name": "dotenv-linter/dotenv-linter",
+      "category": "CLI Tools",
+      "short_reason": "Fast linter for .env files, built in Rust.",
+      "tags": [
+        "rust",
+        "linter",
+        "dotenv"
+      ]
+    },
+    "MitMaro/git-interactive-rebase-tool": {
+      "full_name": "MitMaro/git-interactive-rebase-tool",
+      "category": "CLI Tools",
+      "short_reason": "Terminal-based tool for interactive git rebase sequences.",
+      "tags": [
+        "git",
+        "rust",
+        "editor"
+      ]
+    },
+    "conventional-changelog/conventional-changelog": {
+      "full_name": "conventional-changelog/conventional-changelog",
+      "category": "Miscellaneous",
+      "short_reason": "Generates changelogs and release notes from commit messages.",
+      "tags": [
+        "typescript",
+        "changelog",
+        "git"
+      ]
+    },
+    "conventional-changelog/commitlint": {
+      "full_name": "conventional-changelog/commitlint",
+      "category": "Miscellaneous",
+      "short_reason": "Lints commit messages to ensure they follow conventions.",
+      "tags": [
+        "typescript",
+        "lint",
+        "commit"
+      ]
+    },
+    "saleor/saleor": {
+      "full_name": "saleor/saleor",
+      "category": "Django",
+      "short_reason": "High performance headless commerce API for various e-commerce needs.",
+      "tags": [
+        "python",
+        "commerce",
+        "django"
+      ]
+    },
+    "astral-sh/ty": {
+      "full_name": "astral-sh/ty",
+      "category": "Python",
+      "short_reason": "Fast type checker and language server for Python, written in Rust.",
+      "tags": [
+        "python",
+        "rust"
+      ]
+    },
+    "keycloak/keycloak": {
+      "full_name": "keycloak/keycloak",
+      "category": "Security",
+      "short_reason": "Open source identity and access management for applications.",
+      "tags": [
+        "java",
+        "security"
+      ]
+    },
+    "alicankiraz1/Ai-Arastirma-Okumalarim-TR": {
+      "full_name": "alicankiraz1/Ai-Arastirma-Okumalarim-TR",
+      "category": "Learning Resources",
+      "short_reason": "Turkish research articles and elaborative documents about AI.",
+      "tags": [
+        "ai",
+        "turkish"
+      ]
+    },
+    "backstage/backstage": {
+      "full_name": "backstage/backstage",
+      "category": "Miscellaneous",
+      "short_reason": "Framework for building developer portals and enhancing dev experience.",
+      "tags": [
+        "typescript",
+        "developer-experience"
+      ]
+    },
+    "emir/markdown-plus-plus": {
+      "full_name": "emir/markdown-plus-plus",
+      "category": "Frontend",
+      "short_reason": "Browser-based content management panel for static site generators.",
+      "tags": [
+        "typescript",
+        "static-site"
+      ]
+    },
+    "Archmonger/django-dbbackup": {
+      "full_name": "Archmonger/django-dbbackup",
+      "category": "Django",
+      "short_reason": "Tool for backing up and restoring Django database and media.",
+      "tags": [
+        "django",
+        "backup",
+        "python"
+      ]
+    },
+    "django-notifications/django-notifications": {
+      "full_name": "django-notifications/django-notifications",
+      "category": "Django",
+      "short_reason": "Notifications app for Django similar to GitHub notifications.",
+      "tags": [
+        "django",
+        "notification",
+        "python"
+      ]
+    },
+    "justquick/django-activity-stream": {
+      "full_name": "justquick/django-activity-stream",
+      "category": "Django",
+      "short_reason": "Generates activity streams from user actions on a site.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "lissy93/dashy": {
+      "full_name": "lissy93/dashy",
+      "category": "Miscellaneous",
+      "short_reason": "Self-hostable personal dashboard with various features and themes.",
+      "tags": [
+        "vue",
+        "dashboard",
+        "self-hosted"
+      ]
+    },
+    "django-import-export/django-import-export": {
+      "full_name": "django-import-export/django-import-export",
+      "category": "Django",
+      "short_reason": "Library for importing and exporting data integrated with Django admin.",
+      "tags": [
+        "django",
+        "python",
+        "import-export"
+      ]
+    },
+    "YasserShkeir/django-smart-ratelimit": {
+      "full_name": "YasserShkeir/django-smart-ratelimit",
+      "category": "Django",
+      "short_reason": "Flexible rate limiting library for Django applications.",
+      "tags": [
+        "django",
+        "python",
+        "ratelimit"
+      ]
+    },
+    "jazzband/django-auditlog": {
+      "full_name": "jazzband/django-auditlog",
+      "category": "Django",
+      "short_reason": "Logs changes made to objects in a Django application.",
+      "tags": [
+        "django",
+        "python",
+        "auditing"
+      ]
+    },
+    "jschneier/django-storages": {
+      "full_name": "jschneier/django-storages",
+      "category": "Django",
+      "short_reason": "Django storage backends for various storage services.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "Suor/django-cacheops": {
+      "full_name": "Suor/django-cacheops",
+      "category": "Django",
+      "short_reason": "ORM caching with automatic event-driven invalidation.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "anymail/django-anymail": {
+      "full_name": "anymail/django-anymail",
+      "category": "Django",
+      "short_reason": "Django email backends supporting multiple services.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "highcharts-for-python/highcharts-for-python-demos": {
+      "full_name": "highcharts-for-python/highcharts-for-python-demos",
+      "category": "Miscellaneous",
+      "short_reason": "Demos for data visualization with Highcharts in Python.",
+      "tags": [
+        "visualization",
+        "python"
+      ]
+    },
+    "alltheplaces/alltheplaces": {
+      "full_name": "alltheplaces/alltheplaces",
+      "category": "Miscellaneous",
+      "short_reason": "Scrapers and spiders to extract location information.",
+      "tags": [
+        "python",
+        "scrapy"
+      ]
+    },
+    "kelseyhightower/kubernetes-the-hard-way": {
+      "full_name": "kelseyhightower/kubernetes-the-hard-way",
+      "category": "Learning Resources",
+      "short_reason": "Manual setup guide for Kubernetes without scripts.",
+      "tags": [
+        "kubernetes",
+        "learning"
+      ]
+    },
+    "browser-use/browser-use": {
+      "full_name": "browser-use/browser-use",
+      "category": "AI Agents",
+      "short_reason": "Automate online tasks using AI agents and browser automation.",
+      "tags": [
+        "ai-agents",
+        "python"
+      ]
+    },
+    "utkusen/baitroute": {
+      "full_name": "utkusen/baitroute",
+      "category": "Security",
+      "short_reason": "Web honeypot library to mislead attackers.",
+      "tags": [
+        "honeypot",
+        "security"
+      ]
+    },
+    "django/django": {
+      "full_name": "django/django",
+      "category": "Django",
+      "short_reason": "The web framework for perfectionists with deadlines.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "cncf/landscape": {
+      "full_name": "cncf/landscape",
+      "category": "Miscellaneous",
+      "short_reason": "Interactive landscape for cloud-native projects and products.",
+      "tags": [
+        "cloud-native"
+      ]
+    },
+    "pocketbase/pocketbase": {
+      "full_name": "pocketbase/pocketbase",
+      "category": "Miscellaneous",
+      "short_reason": "Open-source realtime backend in a single file.",
+      "tags": [
+        "backend"
+      ]
+    },
+    "AtuboDad/playwright_stealth": {
+      "full_name": "AtuboDad/playwright_stealth",
+      "category": "Miscellaneous",
+      "short_reason": "Stealth mode for Playwright to avoid detection.",
+      "tags": [
+        "python"
+      ]
+    },
+    "onurravli/onurravli-cli": {
+      "full_name": "onurravli/onurravli-cli",
+      "category": "CLI Tools",
+      "short_reason": "Command-line interface tool by Onur Ravli.",
+      "tags": [
+        "cli"
+      ]
+    },
+    "microsoft/MS-DOS": {
+      "full_name": "microsoft/MS-DOS",
+      "category": "Miscellaneous",
+      "short_reason": "Original MS-DOS source code for reference.",
+      "tags": [
+        "ms-dos"
+      ]
+    },
+    "Furkan-Gulsen/AWS-Certified-Cloud-Practitioner-Certification-My-Notes": {
+      "full_name": "Furkan-Gulsen/AWS-Certified-Cloud-Practitioner-Certification-My-Notes",
+      "category": "Learning Resources",
+      "short_reason": "Personal notes for AWS Certified Cloud Practitioner exam.",
+      "tags": [
+        "aws",
+        "learning"
+      ]
+    },
+    "fatihes1/refactoring-turkce-kaynak": {
+      "full_name": "fatihes1/refactoring-turkce-kaynak",
+      "category": "Learning Resources",
+      "short_reason": "Turkish resources on refactoring concepts.",
+      "tags": [
+        "refactoring",
+        "learning"
+      ]
+    },
+    "astral-sh/uv": {
+      "full_name": "astral-sh/uv",
+      "category": "Package Management",
+      "short_reason": "Fast package manager for Python projects written in Rust.",
+      "tags": [
+        "python",
+        "packaging"
+      ]
+    },
+    "furkanonder/akarsu": {
+      "full_name": "furkanonder/akarsu",
+      "category": "Miscellaneous",
+      "short_reason": "Profiler based on PEP669 for Python.",
+      "tags": [
+        "python"
+      ]
+    },
+    "onuralpszr/yuko": {
+      "full_name": "onuralpszr/yuko",
+      "category": "Miscellaneous",
+      "short_reason": "Rust-backed validator library for Python applications.",
+      "tags": [
+        "python",
+        "validator"
+      ]
+    },
+    "dkarakay/interview": {
+      "full_name": "dkarakay/interview",
+      "category": "Learning Resources",
+      "short_reason": "Python implementation for LeetCode & CP questions.",
+      "tags": [
+        "python",
+        "learning"
+      ]
+    },
+    "avelino/awesome-go": {
+      "full_name": "avelino/awesome-go",
+      "category": "Miscellaneous",
+      "short_reason": "A curated list of awesome Go frameworks and libraries.",
+      "tags": [
+        "go",
+        "awesome"
+      ]
+    },
+    "Furkan-Gulsen/turkce-go-egitimi": {
+      "full_name": "Furkan-Gulsen/turkce-go-egitimi",
+      "category": "Learning Resources",
+      "short_reason": "A Go language tutorial series covering basics in Turkish.",
+      "tags": [
+        "go",
+        "learning",
+        "turkish"
+      ]
+    },
+    "cookpete/auto-changelog": {
+      "full_name": "cookpete/auto-changelog",
+      "category": "CLI Tools",
+      "short_reason": "Command line tool for generating changelogs from git history.",
+      "tags": [
+        "cli",
+        "changelog"
+      ]
+    },
+    "ryanmcdermott/clean-code-javascript": {
+      "full_name": "ryanmcdermott/clean-code-javascript",
+      "category": "Learning Resources",
+      "short_reason": "Clean Code concepts adapted for JavaScript programming.",
+      "tags": [
+        "javascript",
+        "learning",
+        "clean-code"
+      ]
+    },
+    "suadev/turkish-microservice-architecture-book": {
+      "full_name": "suadev/turkish-microservice-architecture-book",
+      "category": "Learning Resources",
+      "short_reason": "Open Source Turkish Microservices eBook.",
+      "tags": [
+        "microservices",
+        "turkish",
+        "learning"
+      ]
+    },
+    "kamranabdicse/fastapi-postgres-boilerplate": {
+      "full_name": "kamranabdicse/fastapi-postgres-boilerplate",
+      "category": "FastAPI",
+      "short_reason": "Boilerplate for FastAPI with PostgreSQL setup.",
+      "tags": [
+        "fastapi",
+        "postgresql",
+        "boilerplate"
+      ]
+    },
+    "sparckles/Robyn": {
+      "full_name": "sparckles/Robyn",
+      "category": "Python",
+      "short_reason": "A super fast async Python web framework.",
+      "tags": [
+        "python",
+        "async",
+        "web"
+      ]
+    },
+    "fastapi/sqlmodel": {
+      "full_name": "fastapi/sqlmodel",
+      "category": "Databases",
+      "short_reason": "SQL databases in Python with FastAPI support.",
+      "tags": [
+        "python",
+        "fastapi",
+        "sql",
+        "databases"
+      ]
+    },
+    "ycd/manage-fastapi": {
+      "full_name": "ycd/manage-fastapi",
+      "category": "CLI Tools",
+      "short_reason": "CLI tool for generating FastAPI projects and boilerplates.",
+      "tags": [
+        "cli",
+        "fastapi"
+      ]
+    },
+    "RustDili/Rust-Ogrenmek": {
+      "full_name": "RustDili/Rust-Ogrenmek",
+      "category": "Learning Resources",
+      "short_reason": "Turkish translation of Learning Rust.",
+      "tags": [
+        "rust",
+        "learning",
+        "turkish"
+      ]
+    },
+    "ChristopherGS/ultimate-fastapi-tutorial": {
+      "full_name": "ChristopherGS/ultimate-fastapi-tutorial",
+      "category": "Learning Resources",
+      "short_reason": "The ultimate tutorial for learning FastAPI.",
+      "tags": [
+        "fastapi",
+        "learning"
+      ]
+    },
+    "sqlalchemy/sqlalchemy": {
+      "full_name": "sqlalchemy/sqlalchemy",
+      "category": "Databases",
+      "short_reason": "The database toolkit for Python development.",
+      "tags": [
+        "python",
+        "sql",
+        "databases"
+      ]
+    },
+    "mjhea0/awesome-fastapi": {
+      "full_name": "mjhea0/awesome-fastapi",
+      "category": "Miscellaneous",
+      "short_reason": "A curated list of awesome FastAPI projects and resources.",
+      "tags": [
+        "awesome",
+        "fastapi"
+      ]
+    },
+    "nsidnev/fastapi-realworld-example-app": {
+      "full_name": "nsidnev/fastapi-realworld-example-app",
+      "category": "Django",
+      "short_reason": "FastAPI implementation of the RealWorld example app.",
+      "tags": [
+        "fastapi",
+        "example-app",
+        "backend"
+      ]
+    },
+    "pydantic/pydantic": {
+      "full_name": "pydantic/pydantic",
+      "category": "Python",
+      "short_reason": "Data validation using Python type hints.",
+      "tags": [
+        "python",
+        "validation",
+        "data-validation"
+      ]
+    },
+    "Everduin94/better-commits": {
+      "full_name": "Everduin94/better-commits",
+      "category": "CLI Tools",
+      "short_reason": "CLI for better commit messages following specs.",
+      "tags": [
+        "cli",
+        "git",
+        "typescript"
+      ]
+    },
+    "jazzband/django-push-notifications": {
+      "full_name": "jazzband/django-push-notifications",
+      "category": "Django",
+      "short_reason": "Send push notifications to mobile devices in Django.",
+      "tags": [
+        "django",
+        "notifications"
+      ]
+    },
+    "TrangPham/django-admin-confirm": {
+      "full_name": "TrangPham/django-admin-confirm",
+      "category": "Django",
+      "short_reason": "Mixin for confirming changes in Django admin.",
+      "tags": [
+        "django",
+        "admin"
+      ]
+    },
+    "merveenoyan/my_notes": {
+      "full_name": "merveenoyan/my_notes",
+      "category": "Miscellaneous",
+      "short_reason": "Cheatsheets for data science and computer science.",
+      "tags": [
+        "cheatsheets",
+        "learning"
+      ]
+    },
+    "acikyazilimagi/deprem-yardim-backend": {
+      "full_name": "acikyazilimagi/deprem-yardim-backend",
+      "category": "Django",
+      "short_reason": "Backend project for afetharita.com.",
+      "tags": [
+        "django",
+        "backend"
+      ]
+    },
+    "sdmg15/Best-websites-a-programmer-should-visit": {
+      "full_name": "sdmg15/Best-websites-a-programmer-should-visit",
+      "category": "Learning Resources",
+      "short_reason": "A curated list of websites for programmers.",
+      "tags": [
+        "learning",
+        "resources"
+      ]
+    },
+    "mstrYoda/kubernetes-kitap": {
+      "full_name": "mstrYoda/kubernetes-kitap",
+      "category": "Learning Resources",
+      "short_reason": "A book on Kubernetes concepts and usage.",
+      "tags": [
+        "learning",
+        "kubernetes"
+      ]
+    },
+    "fastapi/fastapi": {
+      "full_name": "fastapi/fastapi",
+      "category": "FastAPI",
+      "short_reason": "High performance web framework for building APIs.",
+      "tags": [
+        "fastapi",
+        "python",
+        "api"
+      ]
+    },
+    "enesklcarslan/django-annotatable-properties": {
+      "full_name": "enesklcarslan/django-annotatable-properties",
+      "category": "Django",
+      "short_reason": "Django library for annotating properties on querysets.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "realsuayip/asu": {
+      "full_name": "realsuayip/asu",
+      "category": "Django",
+      "short_reason": "A comprehensive reference project for Django.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "miguelgrinberg/python-socketio": {
+      "full_name": "miguelgrinberg/python-socketio",
+      "category": "Python",
+      "short_reason": "Socket.IO server and client in Python.",
+      "tags": [
+        "python",
+        "socketio"
+      ]
+    },
+    "grpc/grpc": {
+      "full_name": "grpc/grpc",
+      "category": "Miscellaneous",
+      "short_reason": "gRPC framework supporting multiple languages.",
+      "tags": [
+        "grpc"
+      ]
+    },
+    "asottile/reorder-python-imports": {
+      "full_name": "asottile/reorder-python-imports",
+      "category": "Python",
+      "short_reason": "Tool to reorder Python imports automatically.",
+      "tags": [
+        "python",
+        "linting",
+        "tools"
+      ]
+    },
+    "realsuayip/envanter": {
+      "full_name": "realsuayip/envanter",
+      "category": "Miscellaneous",
+      "short_reason": "Environment parser for managing environment variables.",
+      "tags": [
+        "python",
+        "environment"
+      ]
+    },
+    "astral-sh/ruff": {
+      "full_name": "astral-sh/ruff",
+      "category": "Python",
+      "short_reason": "Fast linter and code formatter for Python.",
+      "tags": [
+        "python",
+        "linting"
+      ]
+    },
+    "xonsh/xonsh": {
+      "full_name": "xonsh/xonsh",
+      "category": "CLI Tools",
+      "short_reason": "Python-powered shell with extensive features.",
+      "tags": [
+        "cli",
+        "python",
+        "shell"
+      ]
+    },
+    "fastapi/full-stack-fastapi-template": {
+      "full_name": "fastapi/full-stack-fastapi-template",
+      "category": "FastAPI",
+      "short_reason": "Full stack web application template using FastAPI.",
+      "tags": [
+        "fastapi",
+        "typescript",
+        "react",
+        "postgresql"
+      ]
+    },
+    "realsuayip/pcontract": {
+      "full_name": "realsuayip/pcontract",
+      "category": "Miscellaneous",
+      "short_reason": "Data structure for tracking data over time.",
+      "tags": [
+        "python",
+        "data-tracking"
+      ]
+    },
+    "brandtbucher/specialist": {
+      "full_name": "brandtbucher/specialist",
+      "category": "Miscellaneous",
+      "short_reason": "Visualizes CPython's specializing adaptive interpreter.",
+      "tags": [
+        "python",
+        "visualization"
+      ]
+    },
+    "ahmetveburak/django-bulk-copy": {
+      "full_name": "ahmetveburak/django-bulk-copy",
+      "category": "Django",
+      "short_reason": "Utility for faster mass data creation in Django.",
+      "tags": [
+        "django",
+        "postgresql"
+      ]
+    },
+    "classy-python/ccbv": {
+      "full_name": "classy-python/ccbv",
+      "category": "Documentation",
+      "short_reason": "Documentation tool for Django's class-based views.",
+      "tags": [
+        "django",
+        "documentation"
+      ]
+    },
+    "flet-dev/flet": {
+      "full_name": "flet-dev/flet",
+      "category": "Frontend",
+      "short_reason": "Build cross-platform apps in Python without frontend expertise.",
+      "tags": [
+        "python",
+        "frontend",
+        "cross-platform"
+      ]
+    },
+    "UtkucanBykl/sozluk": {
+      "full_name": "UtkucanBykl/sozluk",
+      "category": "Miscellaneous",
+      "short_reason": "Repository for an unspecified project.",
+      "tags": [
+        "hacktoberfest"
+      ]
+    },
+    "zhanymkanov/fastapi-best-practices": {
+      "full_name": "zhanymkanov/fastapi-best-practices",
+      "category": "Learning Resources",
+      "short_reason": "Collection of best practices for FastAPI.",
+      "tags": [
+        "fastapi",
+        "learning",
+        "best-practices"
+      ]
+    },
+    "django-mptt/django-mptt": {
+      "full_name": "django-mptt/django-mptt",
+      "category": "Django",
+      "short_reason": "Utilities for implementing modified pre-order trees in Django.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "realsuayip/django-questions": {
+      "full_name": "realsuayip/django-questions",
+      "category": "Learning Resources",
+      "short_reason": "Useful Django-related questions to ponder upon.",
+      "tags": [
+        "django"
+      ]
+    },
+    "ezgiturali/Machine-Learning-Deep-Learning-Resources": {
+      "full_name": "ezgiturali/Machine-Learning-Deep-Learning-Resources",
+      "category": "Learning Resources",
+      "short_reason": "Various resources for machine learning and deep learning.",
+      "tags": [
+        "learning",
+        "ml",
+        "deep-learning"
+      ]
+    },
+    "radity/raditian-free-hugo-theme": {
+      "full_name": "radity/raditian-free-hugo-theme",
+      "category": "Miscellaneous",
+      "short_reason": "A personal website theme, not specifically categorized.",
+      "tags": [
+        "hugo",
+        "theme"
+      ]
+    },
+    "EgehanGundogdu/oyk2020-kis-django": {
+      "full_name": "EgehanGundogdu/oyk2020-kis-django",
+      "category": "Django",
+      "short_reason": "A Django project without a detailed description.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "UtkucanBykl/Blog-Django": {
+      "full_name": "UtkucanBykl/Blog-Django",
+      "category": "Django",
+      "short_reason": "A blog project built with Django.",
+      "tags": [
+        "django",
+        "blog"
+      ]
+    },
+    "UtkucanBykl/TwitterFlood": {
+      "full_name": "UtkucanBykl/TwitterFlood",
+      "category": "Miscellaneous",
+      "short_reason": "Python-based Twitter bot project without a description.",
+      "tags": [
+        "python",
+        "twitter-bot"
+      ]
+    },
+    "UtkucanBykl/python-design-patterns": {
+      "full_name": "UtkucanBykl/python-design-patterns",
+      "category": "Learning Resources",
+      "short_reason": "Python design patterns resource.",
+      "tags": [
+        "python",
+        "design-patterns"
+      ]
+    },
+    "more-itertools/more-itertools": {
+      "full_name": "more-itertools/more-itertools",
+      "category": "Python",
+      "short_reason": "Additional iterable routines for Python.",
+      "tags": [
+        "python",
+        "iterables"
+      ]
+    },
+    "hhatto/nude.py": {
+      "full_name": "hhatto/nude.py",
+      "category": "Miscellaneous",
+      "short_reason": "Nudity detection library in Python.",
+      "tags": [
+        "python",
+        "nudity-detection"
+      ]
+    },
+    "realsuayip/django-sozluk": {
+      "full_name": "realsuayip/django-sozluk",
+      "category": "Django",
+      "short_reason": "A social media platform clone using Django.",
+      "tags": [
+        "django",
+        "python",
+        "social-media"
+      ]
+    },
+    "miratcan/InternetGuzeldir": {
+      "full_name": "miratcan/InternetGuzeldir",
+      "category": "Miscellaneous",
+      "short_reason": "Static site generator project with Python.",
+      "tags": [
+        "python",
+        "static-site-generator"
+      ]
+    },
+    "awesome-lists/awesome-bash": {
+      "full_name": "awesome-lists/awesome-bash",
+      "category": "Learning Resources",
+      "short_reason": "A curated list of Bash resources.",
+      "tags": [
+        "bash",
+        "learning"
+      ]
+    },
+    "omergulen/bash-guide": {
+      "full_name": "omergulen/bash-guide",
+      "category": "Learning Resources",
+      "short_reason": "A guide to Bash scripting.",
+      "tags": [
+        "bash",
+        "guide"
+      ]
+    },
+    "veggiemonk/awesome-docker": {
+      "full_name": "veggiemonk/awesome-docker",
+      "category": "Documentation",
+      "short_reason": "Curated list of Docker resources.",
+      "tags": [
+        "docker",
+        "resources"
+      ]
+    },
+    "wsvincent/awesome-django": {
+      "full_name": "wsvincent/awesome-django",
+      "category": "Learning Resources",
+      "short_reason": "Curated list of awesome Django things.",
+      "tags": [
+        "django",
+        "resources"
+      ]
+    },
+    "microsoft/playwright-python": {
+      "full_name": "microsoft/playwright-python",
+      "category": "Testing",
+      "short_reason": "Python bindings for Playwright automation library.",
+      "tags": [
+        "python",
+        "testing",
+        "automation"
+      ]
+    },
+    "sibirbil/IMO2020": {
+      "full_name": "sibirbil/IMO2020",
+      "category": "Learning Resources",
+      "short_reason": "Course materials for ML event in Istanbul.",
+      "tags": [
+        "python",
+        "ml"
+      ]
+    },
+    "awesomedata/awesome-public-datasets": {
+      "full_name": "awesomedata/awesome-public-datasets",
+      "category": "Documentation",
+      "short_reason": "A list of HQ open datasets.",
+      "tags": [
+        "datasets",
+        "documentation"
+      ]
+    },
+    "yz-ai/acikseminer2020": {
+      "full_name": "yz-ai/acikseminer2020",
+      "category": "Learning Resources",
+      "short_reason": "NLP and deep learning seminar resources.",
+      "tags": [
+        "nlp",
+        "deep-learning",
+        "learning"
+      ]
+    },
+    "Developer-Y/cs-video-courses": {
+      "full_name": "Developer-Y/cs-video-courses",
+      "category": "Learning Resources",
+      "short_reason": "List of computer science video courses.",
+      "tags": [
+        "learning",
+        "computer-science"
+      ]
+    },
+    "practical-tutorials/project-based-learning": {
+      "full_name": "practical-tutorials/project-based-learning",
+      "category": "Learning Resources",
+      "short_reason": "Curated list of project-based tutorials",
+      "tags": [
+        "tutorial",
+        "project",
+        "learning"
+      ]
+    },
+    "TheAlgorithms/Python": {
+      "full_name": "TheAlgorithms/Python",
+      "category": "Python",
+      "short_reason": "All Algorithms implemented in Python",
+      "tags": [
+        "python",
+        "algorithms",
+        "education"
+      ]
+    },
+    "mustafamuratcoskun/DeepLearning.ai-Summary": {
+      "full_name": "mustafamuratcoskun/DeepLearning.ai-Summary",
+      "category": "Learning Resources",
+      "short_reason": "Personal notes and summaries on DeepLearning.ai courses",
+      "tags": [
+        "learning",
+        "notes"
+      ]
+    },
+    "mustafamuratcoskun/Papers-Literature-ML-DL-RL-AI": {
+      "full_name": "mustafamuratcoskun/Papers-Literature-ML-DL-RL-AI",
+      "category": "Miscellaneous",
+      "short_reason": "Highly cited and useful papers on various AI topics",
+      "tags": [
+        "papers",
+        "ml",
+        "dl"
+      ]
+    },
+    "cobanov/turk-gelistirici-egitimleri-arsivi": {
+      "full_name": "cobanov/turk-gelistirici-egitimleri-arsivi",
+      "category": "Learning Resources",
+      "short_reason": "Free and quality education initiative in Turkey",
+      "tags": [
+        "education",
+        "turkey"
+      ]
+    },
+    "deeplearningturkiye/turkce-yapay-zeka-kaynaklari": {
+      "full_name": "deeplearningturkiye/turkce-yapay-zeka-kaynaklari",
+      "category": "Learning Resources",
+      "short_reason": "Compilation of deep learning and ML resources in Turkey",
+      "tags": [
+        "deep-learning",
+        "machine-learning",
+        "turkey"
+      ]
+    },
+    "yusufyilmazfr/turkcekaynaklar-com": {
+      "full_name": "yusufyilmazfr/turkcekaynaklar-com",
+      "category": "Learning Resources",
+      "short_reason": "Curated list of Turkish resources",
+      "tags": [
+        "turkey",
+        "resources"
+      ]
+    },
+    "vinta/awesome-python": {
+      "full_name": "vinta/awesome-python",
+      "category": "Python",
+      "short_reason": "An opinionated list of Python frameworks, libraries, and tools",
+      "tags": [
+        "python",
+        "libraries",
+        "tools"
+      ]
+    },
+    "microsoft/ML-For-Beginners": {
+      "full_name": "microsoft/ML-For-Beginners",
+      "category": "Learning Resources",
+      "short_reason": "Classic Machine Learning course with lessons and quizzes",
+      "tags": [
+        "machine-learning",
+        "education",
+        "ml"
+      ]
+    },
+    "microsoft/Data-Science-For-Beginners": {
+      "full_name": "microsoft/Data-Science-For-Beginners",
+      "category": "Learning Resources",
+      "short_reason": "Data Science course for beginners with lesson plans",
+      "tags": [
+        "data-science",
+        "education",
+        "ml"
+      ]
+    },
+    "gto76/python-cheatsheet": {
+      "full_name": "gto76/python-cheatsheet",
+      "category": "Python",
+      "short_reason": "Comprehensive Python Cheatsheet",
+      "tags": [
+        "python",
+        "cheatsheet"
+      ]
+    },
+    "cobanov/paul-graham-turkce": {
+      "full_name": "cobanov/paul-graham-turkce",
+      "category": "Miscellaneous",
+      "short_reason": "Translations of essays from paulgraham.com into Turkish",
+      "tags": [
+        "translation",
+        "essays",
+        "turkey"
+      ]
+    },
+    "yusufyilmazfr/tasarim-desenleri-turkce-kaynak": {
+      "full_name": "yusufyilmazfr/tasarim-desenleri-turkce-kaynak",
+      "category": "Learning Resources",
+      "short_reason": "Resource for design patterns in multiple languages",
+      "tags": [
+        "design-patterns",
+        "learning",
+        "turkey"
+      ]
+    },
+    "django-commons/django-fsm-2": {
+      "full_name": "django-commons/django-fsm-2",
+      "category": "Django",
+      "short_reason": "Django friendly finite state machine support",
+      "tags": [
+        "django",
+        "python"
+      ]
+    }
+  }
+}
