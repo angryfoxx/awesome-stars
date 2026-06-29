@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-06-02T15:08:01.809867Z",
+  "updated_at": "2026-06-29T12:41:22.560284Z",
   "repositories": {
     "pytest-dev/pluggy": {
       "full_name": "pytest-dev/pluggy",
@@ -2505,6 +2505,571 @@
       "tags": [
         "django",
         "python"
+      ]
+    },
+    "Blueshoe/django-o365": {
+      "full_name": "Blueshoe/django-o365",
+      "category": "Django",
+      "short_reason": "Email backend for Django with Microsoft Exchange Online.",
+      "tags": []
+    },
+    "nanorepublica/django-prodserver": {
+      "full_name": "nanorepublica/django-prodserver",
+      "category": "Django",
+      "short_reason": "Django management command for production processes.",
+      "tags": []
+    },
+    "pgdogdev/pgdog": {
+      "full_name": "pgdogdev/pgdog",
+      "category": "Databases",
+      "short_reason": "PostgreSQL connection pooler and load balancer.",
+      "tags": []
+    },
+    "pulumi/pulumi": {
+      "full_name": "pulumi/pulumi",
+      "category": "DevOps",
+      "short_reason": "Infrastructure as Code in any programming language.",
+      "tags": []
+    },
+    "rancher/rancher": {
+      "full_name": "rancher/rancher",
+      "category": "DevOps",
+      "short_reason": "Complete container management platform.",
+      "tags": []
+    },
+    "goharbor/harbor": {
+      "full_name": "goharbor/harbor",
+      "category": "DevOps",
+      "short_reason": "Open source cloud-native container registry.",
+      "tags": []
+    },
+    "zizmorcore/zizmor": {
+      "full_name": "zizmorcore/zizmor",
+      "category": "Security",
+      "short_reason": "Static analysis tool for GitHub Actions.",
+      "tags": []
+    },
+    "fastapi-practices/fastapi-best-architecture": {
+      "full_name": "fastapi-practices/fastapi-best-architecture",
+      "category": "FastAPI",
+      "short_reason": "Enterprise-level backend architecture with FastAPI.",
+      "tags": []
+    },
+    "hynek/psycache": {
+      "full_name": "hynek/psycache",
+      "category": "PostgreSQL",
+      "short_reason": "A PostgreSQL cache backed by psycopg.",
+      "tags": []
+    },
+    "data-privacy-stack/presidio": {
+      "full_name": "data-privacy-stack/presidio",
+      "category": "Security",
+      "short_reason": "Framework for detecting and anonymizing PII.",
+      "tags": []
+    },
+    "offen/docker-volume-backup": {
+      "full_name": "offen/docker-volume-backup",
+      "category": "DevOps",
+      "short_reason": "Backup Docker volumes to cloud storage.",
+      "tags": []
+    },
+    "benrobster/django-threadlocals": {
+      "full_name": "benrobster/django-threadlocals",
+      "category": "Django",
+      "short_reason": "Middleware for storing Django request in threadlocal.",
+      "tags": []
+    },
+    "1jehuang/jcode": {
+      "full_name": "1jehuang/jcode",
+      "category": "AI Agents",
+      "short_reason": "Coding Agent Harness for various AI models.",
+      "tags": []
+    },
+    "saaspegasus/django-boilerplate": {
+      "full_name": "saaspegasus/django-boilerplate",
+      "category": "Django",
+      "short_reason": "Original SaaS boilerplate for Django applications.",
+      "tags": []
+    },
+    "gunnarmorling/1brc": {
+      "full_name": "gunnarmorling/1brc",
+      "category": "Miscellaneous",
+      "short_reason": "Challenge exploring aggregation of 1 billion rows.",
+      "tags": []
+    },
+    "santifer/career-ops": {
+      "full_name": "santifer/career-ops",
+      "category": "AI Agents",
+      "short_reason": "AI-powered job search system with multiple features.",
+      "tags": []
+    },
+    "yourlabs/django-autocomplete-light": {
+      "full_name": "yourlabs/django-autocomplete-light",
+      "category": "Django",
+      "short_reason": "Fresh approach to autocomplete for Django.",
+      "tags": []
+    },
+    "ivelum/djangoql": {
+      "full_name": "ivelum/djangoql",
+      "category": "Django",
+      "short_reason": "Advanced search language for Django applications.",
+      "tags": []
+    },
+    "rust-lang/rustlings": {
+      "full_name": "rust-lang/rustlings",
+      "category": "Learning Resources",
+      "short_reason": "Exercises for getting familiar with Rust programming.",
+      "tags": []
+    },
+    "DietrichGebert/ponytail": {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "AI Agents",
+      "short_reason": "AI agent that optimizes code writing.",
+      "tags": []
+    },
+    "msgspec/msgspec": {
+      "full_name": "msgspec/msgspec",
+      "category": "Python",
+      "short_reason": "Fast serialization and validation library for various formats.",
+      "tags": [
+        "python",
+        "json",
+        "serialization"
+      ]
+    },
+    "tbicr/django-pg-zero-downtime-migrations": {
+      "full_name": "tbicr/django-pg-zero-downtime-migrations",
+      "category": "Django",
+      "short_reason": "Django PostgreSQL backend for zero-downtime migrations.",
+      "tags": [
+        "django",
+        "migrations",
+        "postgresql"
+      ]
+    },
+    "YasserShkeir/django-safe-migrations": {
+      "full_name": "YasserShkeir/django-safe-migrations",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": [
+        "django"
+      ]
+    },
+    "3YOURMIND/django-migration-linter": {
+      "full_name": "3YOURMIND/django-migration-linter",
+      "category": "Django",
+      "short_reason": "Detect backward incompatible migrations for Django projects.",
+      "tags": [
+        "django",
+        "migrations",
+        "linter"
+      ]
+    },
+    "taobojlen/django-zeal": {
+      "full_name": "taobojlen/django-zeal",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": [
+        "django"
+      ]
+    },
+    "PyO3/pyo3": {
+      "full_name": "PyO3/pyo3",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": [
+        "python",
+        "rust"
+      ]
+    },
+    "pytest-dev/pytest-rerunfailures": {
+      "full_name": "pytest-dev/pytest-rerunfailures",
+      "category": "Testing",
+      "short_reason": "Plugin to re-run failed tests to eliminate flakiness.",
+      "tags": [
+        "python",
+        "testing",
+        "pytest"
+      ]
+    },
+    "rohitg00/ai-engineering-from-scratch": {
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "category": "Learning Resources",
+      "short_reason": "Comprehensive resource for AI engineering concepts.",
+      "tags": [
+        "ai",
+        "tutorial",
+        "machine-learning",
+        "python"
+      ]
+    },
+    "restic/restic": {
+      "full_name": "restic/restic",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": [
+        "backup",
+        "go"
+      ]
+    },
+    "astral-sh/ty-pre-commit": {
+      "full_name": "astral-sh/ty-pre-commit",
+      "category": "CLI Tools",
+      "short_reason": "A pre-commit hook utility.",
+      "tags": [
+        "python"
+      ]
+    },
+    "apple/container": {
+      "full_name": "apple/container",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": [
+        "mac",
+        "container"
+      ]
+    },
+    "django-commons/django-tasks-scheduler": {
+      "full_name": "django-commons/django-tasks-scheduler",
+      "category": "Django",
+      "short_reason": "Async tasks scheduler for Django using Redis protocol.",
+      "tags": [
+        "django",
+        "tasks",
+        "redis"
+      ]
+    },
+    "addyosmani/agent-skills": {
+      "full_name": "addyosmani/agent-skills",
+      "category": "AI Agents",
+      "short_reason": "Engineering skills for AI coding agents.",
+      "tags": [
+        "ai",
+        "agents"
+      ]
+    },
+    "ogulcancelik/herdr": {
+      "full_name": "ogulcancelik/herdr",
+      "category": "CLI Tools",
+      "short_reason": "Agent multiplexer for terminal environments.",
+      "tags": [
+        "cli",
+        "agents"
+      ]
+    },
+    "TauricResearch/TradingAgents": {
+      "full_name": "TauricResearch/TradingAgents",
+      "category": "AI Agents",
+      "short_reason": "Framework for multi-agent financial trading using LLMs.",
+      "tags": [
+        "ai",
+        "trading",
+        "llm"
+      ]
+    },
+    "knadh/oat": {
+      "full_name": "knadh/oat",
+      "category": "Frontend",
+      "short_reason": "Ultra-lightweight UI library for web applications.",
+      "tags": [
+        "frontend",
+        "css"
+      ]
+    },
+    "jawah/niquests": {
+      "full_name": "jawah/niquests",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": [
+        "http",
+        "python"
+      ]
+    },
+    "Bachmann1234/diff_cover": {
+      "full_name": "Bachmann1234/diff_cover",
+      "category": "Testing",
+      "short_reason": "Find lines needing test coverage in diffs.",
+      "tags": [
+        "testing",
+        "coverage"
+      ]
+    },
+    "fatihguzeldev/stack-over-papers": {
+      "full_name": "fatihguzeldev/stack-over-papers",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": []
+    },
+    "RsyncProject/rsync": {
+      "full_name": "RsyncProject/rsync",
+      "category": "Miscellaneous",
+      "short_reason": "Repository purpose is unclear.",
+      "tags": []
+    },
+    "cloudnative-pg/cloudnative-pg": {
+      "full_name": "cloudnative-pg/cloudnative-pg",
+      "category": "Databases",
+      "short_reason": "Manages PostgreSQL in Kubernetes environments.",
+      "tags": [
+        "postgresql",
+        "kubernetes",
+        "devops"
+      ]
+    },
+    "EnterpriseDB/repmgr": {
+      "full_name": "EnterpriseDB/repmgr",
+      "category": "Databases",
+      "short_reason": "Lightweight replication manager for PostgreSQL.",
+      "tags": [
+        "postgresql",
+        "replication"
+      ]
+    },
+    "patroni/patroni": {
+      "full_name": "patroni/patroni",
+      "category": "Databases",
+      "short_reason": "High Availability solution for PostgreSQL with different backends.",
+      "tags": [
+        "postgresql",
+        "kubernetes",
+        "high-availability"
+      ]
+    },
+    "autobase-tech/autobase": {
+      "full_name": "autobase-tech/autobase",
+      "category": "Databases",
+      "short_reason": "Automated database platform for PostgreSQL.",
+      "tags": [
+        "postgresql",
+        "dbaas",
+        "automation"
+      ]
+    },
+    "Graylog2/graylog2-server": {
+      "full_name": "Graylog2/graylog2-server",
+      "category": "Observability",
+      "short_reason": "Free and open source log management solution.",
+      "tags": [
+        "logging",
+        "security"
+      ]
+    },
+    "rsinger86/django-lifecycle": {
+      "full_name": "rsinger86/django-lifecycle",
+      "category": "Django",
+      "short_reason": "Declarative model lifecycle hooks for Django models.",
+      "tags": [
+        "django"
+      ]
+    },
+    "django/django-localflavor": {
+      "full_name": "django/django-localflavor",
+      "category": "Django",
+      "short_reason": "Country-specific helpers for Django.",
+      "tags": [
+        "django"
+      ]
+    },
+    "maldoinc/wireup": {
+      "full_name": "maldoinc/wireup",
+      "category": "Python",
+      "short_reason": "Dependency injection for Python with integrations for frameworks.",
+      "tags": [
+        "python",
+        "django",
+        "fastapi"
+      ]
+    },
+    "vitalik/django-ninja": {
+      "full_name": "vitalik/django-ninja",
+      "category": "Django",
+      "short_reason": "Fast, async-ready framework for building APIs with Django.",
+      "tags": [
+        "django",
+        "api"
+      ]
+    },
+    "iMerica/dj-rest-auth": {
+      "full_name": "iMerica/dj-rest-auth",
+      "category": "Django",
+      "short_reason": "Authentication for Django Rest Framework.",
+      "tags": [
+        "django",
+        "authentication"
+      ]
+    },
+    "joke2k/django-environ": {
+      "full_name": "joke2k/django-environ",
+      "category": "Django",
+      "short_reason": "Utilize environment variables in Django applications.",
+      "tags": [
+        "django",
+        "python"
+      ]
+    },
+    "django-oauth/django-oauth-toolkit": {
+      "full_name": "django-oauth/django-oauth-toolkit",
+      "category": "Django",
+      "short_reason": "OAuth2 support for Django applications.",
+      "tags": [
+        "django",
+        "oauth2"
+      ]
+    },
+    "django-guardian/django-guardian": {
+      "full_name": "django-guardian/django-guardian",
+      "category": "Django",
+      "short_reason": "Per object permissions for Django applications.",
+      "tags": [
+        "django"
+      ]
+    },
+    "geex-arts/django-jet": {
+      "full_name": "geex-arts/django-jet",
+      "category": "Django",
+      "short_reason": "Responsive template for the Django admin interface.",
+      "tags": [
+        "django"
+      ]
+    },
+    "carltongibson/django-filter": {
+      "full_name": "carltongibson/django-filter",
+      "category": "Django",
+      "short_reason": "System for filtering Django QuerySets based on user input.",
+      "tags": [
+        "django"
+      ]
+    },
+    "graphql-python/graphene-django": {
+      "full_name": "graphql-python/graphene-django",
+      "category": "Django",
+      "short_reason": "GraphQL APIs with seamless Django integration.",
+      "tags": [
+        "django",
+        "graphql"
+      ]
+    },
+    "django-crispy-forms/django-crispy-forms": {
+      "full_name": "django-crispy-forms/django-crispy-forms",
+      "category": "Django",
+      "short_reason": "DRY forms rendering for Django applications.",
+      "tags": [
+        "django"
+      ]
+    },
+    "adamchainz/django-cors-headers": {
+      "full_name": "adamchainz/django-cors-headers",
+      "category": "Django",
+      "short_reason": "Handling CORS headers in Django applications.",
+      "tags": [
+        "django",
+        "cors"
+      ]
+    },
+    "django-extensions/django-extensions": {
+      "full_name": "django-extensions/django-extensions",
+      "category": "Django",
+      "short_reason": "Collecting custom management extensions for Django.",
+      "tags": [
+        "django"
+      ]
+    },
+    "adamchainz/django-minify-html": {
+      "full_name": "adamchainz/django-minify-html",
+      "category": "Django",
+      "short_reason": "Minify HTML with Django using fast minifier.",
+      "tags": [
+        "django"
+      ]
+    },
+    "dabapps/django-forms-dynamic": {
+      "full_name": "dabapps/django-forms-dynamic",
+      "category": "Django",
+      "short_reason": "Resolve form field arguments dynamically when a form is instantiated",
+      "tags": [
+        "django"
+      ]
+    },
+    "bernardopires/django-tenant-schemas": {
+      "full_name": "bernardopires/django-tenant-schemas",
+      "category": "Django",
+      "short_reason": "Tenant support for Django using PostgreSQL schemas",
+      "tags": [
+        "django",
+        "postgresql"
+      ]
+    },
+    "arrobalytics/django-ledger": {
+      "full_name": "arrobalytics/django-ledger",
+      "category": "Django",
+      "short_reason": "Django Ledger is a double entry accounting system built on Django",
+      "tags": [
+        "django",
+        "accounting",
+        "finance"
+      ]
+    },
+    "dj-bolt/django-bolt": {
+      "full_name": "dj-bolt/django-bolt",
+      "category": "Django",
+      "short_reason": "Rust-powered API framework for Django achieving 60k+ RPS",
+      "tags": [
+        "django",
+        "api",
+        "rust"
+      ]
+    },
+    "jazzband/django-silk": {
+      "full_name": "jazzband/django-silk",
+      "category": "Django",
+      "short_reason": "Silky smooth profiling for Django",
+      "tags": [
+        "django"
+      ]
+    },
+    "openstack/stevedore": {
+      "full_name": "openstack/stevedore",
+      "category": "Miscellaneous",
+      "short_reason": "Manage dynamic plugins for Python applications",
+      "tags": [
+        "python"
+      ]
+    },
+    "pydantic/monty": {
+      "full_name": "pydantic/monty",
+      "category": "AI Agents",
+      "short_reason": "A minimal, secure Python interpreter written in Rust for use by AI",
+      "tags": [
+        "rust",
+        "ai"
+      ]
+    },
+    "Egonex-AI/Understand-Anything": {
+      "full_name": "Egonex-AI/Understand-Anything",
+      "category": "LLM Tooling",
+      "short_reason": "Graphs for turning code into an interactive knowledge graph",
+      "tags": [
+        "typescript",
+        "ai"
+      ]
+    },
+    "opensandbox-group/OpenSandbox": {
+      "full_name": "opensandbox-group/OpenSandbox",
+      "category": "AI Agents",
+      "short_reason": "Secure, Fast, and Extensible Sandbox runtime for AI agents",
+      "tags": [
+        "python",
+        "ai",
+        "sandbox"
+      ]
+    },
+    "PgCache/pgcache": {
+      "full_name": "PgCache/pgcache",
+      "category": "Databases",
+      "short_reason": "PostgreSQL proxy for query aware caching",
+      "tags": [
+        "postgresql",
+        "database"
       ]
     }
   }
